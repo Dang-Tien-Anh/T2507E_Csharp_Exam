@@ -1,0 +1,14 @@
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\bin\Debug\net8.0\T2507E_Exam.exe
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\bin\Debug\net8.0\T2507E_Exam.deps.json
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\bin\Debug\net8.0\T2507E_Exam.runtimeconfig.json
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\bin\Debug\net8.0\T2507E_Exam.dll
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\bin\Debug\net8.0\T2507E_Exam.pdb
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.GeneratedMSBuildEditorConfig.editorconfig
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.AssemblyInfoInputs.cache
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.AssemblyInfo.cs
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.csproj.CoreCompileInputs.cache
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.dll
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\refint\T2507E_Exam.dll
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.pdb
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\T2507E_Exam.genruntimeconfig.cache
+D:\t2507e_c#\T2507E_Exam\T2507E_Exam\T2507E_Exam\obj\Debug\net8.0\ref\T2507E_Exam.dll

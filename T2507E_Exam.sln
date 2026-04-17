@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "T2507E_Exam", "T2507E_Exam\T2507E_Exam.csproj", "{1F86B230-CA9F-4BA8-BD86-EB411C3C10CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F86B230-CA9F-4BA8-BD86-EB411C3C10CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F86B230-CA9F-4BA8-BD86-EB411C3C10CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F86B230-CA9F-4BA8-BD86-EB411C3C10CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F86B230-CA9F-4BA8-BD86-EB411C3C10CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
